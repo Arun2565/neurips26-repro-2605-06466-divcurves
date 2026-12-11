@@ -1,0 +1,7 @@
+.venv/
+upstream/
+dataset_export/
+*.egg-info/
+__pycache__/
+*.pyc
+.DS_Store

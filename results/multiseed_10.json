@@ -1,0 +1,989 @@
+{
+  "n_seeds": 10,
+  "total_graphs_evaluated": 2400,
+  "seeds_passing_falsification_criterion": 10,
+  "total_runtime_sec": 538.6012379580061,
+  "method_summary": {
+    "Diversity Curves (Shortest Path)": {
+      "silh_mean_across_seeds": 0.4469757162641083,
+      "silh_std_across_seeds": 0.014069399528341372,
+      "silh_min": 0.4222077096725835,
+      "silh_max": 0.469594022124148,
+      "acc_clean_mean_across_seeds": 0.9233333333333332,
+      "acc_clean_std_across_seeds": 0.01865252440466622,
+      "size_rho_mean": 0.03551190652152565
+    },
+    "Diversity Curves (SP, PCA-2)": {
+      "silh_mean_across_seeds": 0.4566127247260726,
+      "silh_std_across_seeds": 0.014629764999986906,
+      "silh_min": 0.43065345070933153,
+      "silh_max": 0.4811891215246019,
+      "acc_clean_mean_across_seeds": 0.9220833333333334,
+      "acc_clean_std_across_seeds": 0.018638557705287592,
+      "size_rho_mean": 0.03403214602596892
+    },
+    "Spread Function (Shortest Path)": {
+      "silh_mean_across_seeds": 0.034408151785694896,
+      "silh_std_across_seeds": 0.0026791247492168246,
+      "silh_min": 0.028386656217496475,
+      "silh_max": 0.03768686584734762,
+      "acc_clean_mean_across_seeds": 0.91375,
+      "acc_clean_std_across_seeds": 0.018262172500675956,
+      "size_rho_mean": 0.7736004919761739
+    },
+    "Kernel Shortest Path": {
+      "silh_mean_across_seeds": 0.298209013470668,
+      "silh_std_across_seeds": 0.020404432693460574,
+      "silh_min": 0.2559982701230977,
+      "silh_max": 0.3280916113718032,
+      "acc_clean_mean_across_seeds": 0.8066666666666666,
+      "acc_clean_std_across_seeds": 0.020682789409984755,
+      "size_rho_mean": 0.05601024450234875
+    },
+    "Kernel Core Framework": {
+      "silh_mean_across_seeds": 0.25957750731106444,
+      "silh_std_across_seeds": 0.016525963305491522,
+      "silh_min": 0.2339017230544437,
+      "silh_max": 0.2888538023285909,
+      "acc_clean_mean_across_seeds": 0.8191666666666666,
+      "acc_clean_std_across_seeds": 0.022760833806246127,
+      "size_rho_mean": 0.1609102473860599
+    },
+    "Kernel WL Optimal Assignment": {
+      "silh_mean_across_seeds": 0.020155550443557123,
+      "silh_std_across_seeds": 0.002120838957545235,
+      "silh_min": 0.01702458340681641,
+      "silh_max": 0.0240638827601152,
+      "acc_clean_mean_across_seeds": 0.8645833333333334,
+      "acc_clean_std_across_seeds": 0.01385064178216223,
+      "size_rho_mean": 0.45228531543538936
+    },
+    "FEATHER": {
+      "silh_mean_across_seeds": 0.1219938899713324,
+      "silh_std_across_seeds": 0.00807244975142004,
+      "silh_min": 0.10559404047107696,
+      "silh_max": 0.133672646192351,
+      "acc_clean_mean_across_seeds": 0.7229166666666667,
+      "acc_clean_std_across_seeds": 0.030060702475712922,
+      "size_rho_mean": 0.144542072375787
+    },
+    "NetLSD": {
+      "silh_mean_across_seeds": 0.0718749343854578,
+      "silh_std_across_seeds": 0.02459583342211348,
+      "silh_min": 0.03910352778896915,
+      "silh_max": 0.10987379259408014,
+      "acc_clean_mean_across_seeds": 0.93625,
+      "acc_clean_std_across_seeds": 0.013572081229085283,
+      "size_rho_mean": 0.13591503815374634
+    },
+    "SpectralZoo": {
+      "silh_mean_across_seeds": 0.07075669788111766,
+      "silh_std_across_seeds": 0.008238044113620602,
+      "silh_min": 0.061249102090317226,
+      "silh_max": 0.0870997361138224,
+      "acc_clean_mean_across_seeds": 0.65,
+      "acc_clean_std_across_seeds": 0.028443413609793345,
+      "size_rho_mean": 0.15025668392006736
+    },
+    "PH Vietoris Rips": {
+      "silh_mean_across_seeds": 0.0019498819643860936,
+      "silh_std_across_seeds": 0.007169754896777504,
+      "silh_min": -0.014805498329775362,
+      "silh_max": 0.011319353529167974,
+      "acc_clean_mean_across_seeds": 0.7949999999999999,
+      "acc_clean_std_across_seeds": 0.018800856954464134,
+      "size_rho_mean": 0.42506222994877696
+    },
+    "TopER Degree": {
+      "silh_mean_across_seeds": -0.08145789009792014,
+      "silh_std_across_seeds": 0.008113152102606196,
+      "silh_min": -0.09243070985414761,
+      "silh_max": -0.06443441828758449,
+      "acc_clean_mean_across_seeds": 0.7120833333333334,
+      "acc_clean_std_across_seeds": 0.02995656578003118,
+      "size_rho_mean": 0.2905862136652507
+    }
+  },
+  "per_seed": [
+    {
+      "seed_idx": 0,
+      "seed_np": 1000,
+      "seed_py": 2000,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.29727095785226143,
+      "margin": 0.15156250519048914,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.44883346304275057,
+          "silh_std": 0.029706175386139587,
+          "acc_clean_mean": 0.9333333333333332,
+          "acc_clean_std": 0.056519416526043906,
+          "size_distance_spearman_rho": 0.034027792587702915
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.45825466609524024,
+          "silh_std": 0.030386411004029473,
+          "acc_clean_mean": 0.9333333333333333,
+          "acc_clean_std": 0.042491829279939886,
+          "size_distance_spearman_rho": 0.03255123551974509
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.037378413327014866,
+          "silh_std": 0.019518645801996,
+          "acc_clean_mean": 0.9125,
+          "acc_clean_std": 0.07083333333333333,
+          "size_distance_spearman_rho": 0.7753517257575145
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.29727095785226143,
+          "silh_std": 0.042141563685316165,
+          "acc_clean_mean": 0.7750000000000001,
+          "acc_clean_std": 0.07728015412913086,
+          "size_distance_spearman_rho": 0.05331339442934256
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.26263834965796706,
+          "silh_std": 0.025774313190940305,
+          "acc_clean_mean": 0.7708333333333333,
+          "acc_clean_std": 0.07960405489392833,
+          "size_distance_spearman_rho": 0.16076483165788388
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.019441764399779224,
+          "silh_std": 0.004573061485771162,
+          "acc_clean_mean": 0.8583333333333334,
+          "acc_clean_std": 0.08579691784155835,
+          "size_distance_spearman_rho": 0.46360931417865464
+        },
+        "FEATHER": {
+          "silh_mean": 0.12046172163624327,
+          "silh_std": 0.023703137791749762,
+          "acc_clean_mean": 0.75,
+          "acc_clean_std": 0.06180165405913052,
+          "size_distance_spearman_rho": 0.14921037382936464
+        },
+        "NetLSD": {
+          "silh_mean": 0.07404151356150582,
+          "silh_std": 0.03673562818940575,
+          "acc_clean_mean": 0.9291666666666668,
+          "acc_clean_std": 0.05907269532815761,
+          "size_distance_spearman_rho": 0.12933856692371487
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.061249102090317226,
+          "silh_std": 0.03176758266216579,
+          "acc_clean_mean": 0.6458333333333333,
+          "acc_clean_std": 0.08589803386703461,
+          "size_distance_spearman_rho": 0.1572066795304514
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.00013447124399578884,
+          "silh_std": 0.02808590375393351,
+          "acc_clean_mean": 0.7791666666666666,
+          "acc_clean_std": 0.0722889648870728,
+          "size_distance_spearman_rho": 0.42098458417984086
+        },
+        "TopER Degree": {
+          "silh_mean": -0.08045576546803769,
+          "silh_std": 0.01825038002504123,
+          "acc_clean_mean": 0.6708333333333333,
+          "acc_clean_std": 0.11703809920990117,
+          "size_distance_spearman_rho": 0.3197982826000034
+        }
+      }
+    },
+    {
+      "seed_idx": 1,
+      "seed_np": 1017,
+      "seed_py": 2031,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.30405931006695575,
+      "margin": 0.11814839960562773,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4222077096725835,
+          "silh_std": 0.030736549690485088,
+          "acc_clean_mean": 0.8958333333333333,
+          "acc_clean_std": 0.06782841915041544,
+          "size_distance_spearman_rho": 0.022292663925979585
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.43065345070933153,
+          "silh_std": 0.03136532737452525,
+          "acc_clean_mean": 0.8916666666666666,
+          "acc_clean_std": 0.06770032003863301,
+          "size_distance_spearman_rho": 0.021062320946740834
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.028386656217496475,
+          "silh_std": 0.020097983645322285,
+          "acc_clean_mean": 0.8875,
+          "acc_clean_std": 0.04583333333333333,
+          "size_distance_spearman_rho": 0.77561531034681
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.30405931006695575,
+          "silh_std": 0.04388986929682893,
+          "acc_clean_mean": 0.8333333333333334,
+          "acc_clean_std": 0.1003466214899358,
+          "size_distance_spearman_rho": 0.03387091666913288
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.23781498412526422,
+          "silh_std": 0.026194171657642717,
+          "acc_clean_mean": 0.8,
+          "acc_clean_std": 0.1034139470499238,
+          "size_distance_spearman_rho": 0.14740080084273968
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.018578290321359766,
+          "silh_std": 0.0038720238339871767,
+          "acc_clean_mean": 0.8708333333333333,
+          "acc_clean_std": 0.08630131323836658,
+          "size_distance_spearman_rho": 0.4392395141583837
+        },
+        "FEATHER": {
+          "silh_mean": 0.10559404047107696,
+          "silh_std": 0.022780205262619597,
+          "acc_clean_mean": 0.6958333333333334,
+          "acc_clean_std": 0.11494261853444769,
+          "size_distance_spearman_rho": 0.13888632304018864
+        },
+        "NetLSD": {
+          "silh_mean": 0.10987379259408014,
+          "silh_std": 0.03811938798710787,
+          "acc_clean_mean": 0.9416666666666667,
+          "acc_clean_std": 0.05335936864527374,
+          "size_distance_spearman_rho": 0.11872649902918499
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.06716168993506307,
+          "silh_std": 0.03087145193881028,
+          "acc_clean_mean": 0.5958333333333334,
+          "acc_clean_std": 0.09138213416442212,
+          "size_distance_spearman_rho": 0.14401391097328756
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": -0.002000052503762938,
+          "silh_std": 0.02773883121707193,
+          "acc_clean_mean": 0.775,
+          "acc_clean_std": 0.08975274678557507,
+          "size_distance_spearman_rho": 0.4317529402889978
+        },
+        "TopER Degree": {
+          "silh_mean": -0.08755816090969304,
+          "silh_std": 0.018165470887036777,
+          "acc_clean_mean": 0.6958333333333333,
+          "acc_clean_std": 0.11031835245728105,
+          "size_distance_spearman_rho": 0.2875072677870464
+        }
+      }
+    },
+    {
+      "seed_idx": 2,
+      "seed_np": 1034,
+      "seed_py": 2062,
+      "best_baseline": "Kernel Core Framework",
+      "best_baseline_silh": 0.2711405112804827,
+      "margin": 0.17032860789699467,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4414691191774774,
+          "silh_std": 0.031849318990351976,
+          "acc_clean_mean": 0.8999999999999998,
+          "acc_clean_std": 0.05,
+          "size_distance_spearman_rho": 0.0313697222080305
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.451052595867915,
+          "silh_std": 0.03246053375264186,
+          "acc_clean_mean": 0.9041666666666666,
+          "acc_clean_std": 0.04947642536265799,
+          "size_distance_spearman_rho": 0.03009489722188916
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.035068384741742224,
+          "silh_std": 0.020150858622913954,
+          "acc_clean_mean": 0.9041666666666666,
+          "acc_clean_std": 0.059072695328157614,
+          "size_distance_spearman_rho": 0.7679547003321601
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.2559982701230977,
+          "silh_std": 0.043766610095666375,
+          "acc_clean_mean": 0.8291666666666666,
+          "acc_clean_std": 0.14000248013676203,
+          "size_distance_spearman_rho": 0.0692469012778153
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.2711405112804827,
+          "silh_std": 0.028482730008044722,
+          "acc_clean_mean": 0.8541666666666666,
+          "acc_clean_std": 0.08984941105353261,
+          "size_distance_spearman_rho": 0.16057966483670286
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.023011176862056906,
+          "silh_std": 0.005003029563848508,
+          "acc_clean_mean": 0.8666666666666668,
+          "acc_clean_std": 0.11303883305208778,
+          "size_distance_spearman_rho": 0.44027238090699644
+        },
+        "FEATHER": {
+          "silh_mean": 0.1307165668120699,
+          "silh_std": 0.021614040656300872,
+          "acc_clean_mean": 0.725,
+          "acc_clean_std": 0.11960583412006101,
+          "size_distance_spearman_rho": 0.14179152914168247
+        },
+        "NetLSD": {
+          "silh_mean": 0.03910352778896915,
+          "silh_std": 0.03309886952255544,
+          "acc_clean_mean": 0.9333333333333333,
+          "acc_clean_std": 0.04639803635691686,
+          "size_distance_spearman_rho": 0.13788680499016995
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.07988793550393042,
+          "silh_std": 0.03178147143255284,
+          "acc_clean_mean": 0.675,
+          "acc_clean_std": 0.1440968038815882,
+          "size_distance_spearman_rho": 0.14972950611703462
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.009746140031448703,
+          "silh_std": 0.028096933566819884,
+          "acc_clean_mean": 0.8375,
+          "acc_clean_std": 0.07783975705112252,
+          "size_distance_spearman_rho": 0.42442975843056696
+        },
+        "TopER Degree": {
+          "silh_mean": -0.08440533695484641,
+          "silh_std": 0.01888772389094613,
+          "acc_clean_mean": 0.6874999999999999,
+          "acc_clean_std": 0.08175590362645242,
+          "size_distance_spearman_rho": 0.32196635887128633
+        }
+      }
+    },
+    {
+      "seed_idx": 3,
+      "seed_np": 1051,
+      "seed_py": 2093,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.31248282156939505,
+      "margin": 0.15048608778080336,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4629689093501984,
+          "silh_std": 0.027601296917587618,
+          "acc_clean_mean": 0.9541666666666668,
+          "acc_clean_std": 0.05086064839889043,
+          "size_distance_spearman_rho": 0.029263246688708073
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.4729143636336812,
+          "silh_std": 0.028193655263032427,
+          "acc_clean_mean": 0.9458333333333334,
+          "acc_clean_std": 0.06194195311382712,
+          "size_distance_spearman_rho": 0.027971905856511974
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.03505961488523404,
+          "silh_std": 0.019661080462871076,
+          "acc_clean_mean": 0.9291666666666668,
+          "acc_clean_std": 0.06468406123441676,
+          "size_distance_spearman_rho": 0.7683838767328697
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.31248282156939505,
+          "silh_std": 0.03993599368286304,
+          "acc_clean_mean": 0.8083333333333332,
+          "acc_clean_std": 0.09895285072531598,
+          "size_distance_spearman_rho": 0.04162502359618857
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.25680020659521213,
+          "silh_std": 0.026691079401530565,
+          "acc_clean_mean": 0.8458333333333334,
+          "acc_clean_std": 0.0932626220233308,
+          "size_distance_spearman_rho": 0.15639481246129955
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.020666538957730116,
+          "silh_std": 0.004686959426284746,
+          "acc_clean_mean": 0.8625,
+          "acc_clean_std": 0.09868932735272509,
+          "size_distance_spearman_rho": 0.4533606630688792
+        },
+        "FEATHER": {
+          "silh_mean": 0.11831465144217163,
+          "silh_std": 0.02360723978164309,
+          "acc_clean_mean": 0.7125,
+          "acc_clean_std": 0.057282196186948006,
+          "size_distance_spearman_rho": 0.1351580777389084
+        },
+        "NetLSD": {
+          "silh_mean": 0.10193568037759095,
+          "silh_std": 0.0406120259342201,
+          "acc_clean_mean": 0.925,
+          "acc_clean_std": 0.06400954789890508,
+          "size_distance_spearman_rho": 0.12758843955975646
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.07042259015204184,
+          "silh_std": 0.03069720174624536,
+          "acc_clean_mean": 0.6375000000000001,
+          "acc_clean_std": 0.08343743497708661,
+          "size_distance_spearman_rho": 0.1403675860621694
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.005400451431128341,
+          "silh_std": 0.02966645964511743,
+          "acc_clean_mean": 0.8,
+          "acc_clean_std": 0.07406828681096324,
+          "size_distance_spearman_rho": 0.42625963916035164
+        },
+        "TopER Degree": {
+          "silh_mean": -0.08537961966354628,
+          "silh_std": 0.0206963062196366,
+          "acc_clean_mean": 0.6708333333333334,
+          "acc_clean_std": 0.1140327681950334,
+          "size_distance_spearman_rho": 0.27847680246223483
+        }
+      }
+    },
+    {
+      "seed_idx": 4,
+      "seed_np": 1068,
+      "seed_py": 2124,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.2714447000045227,
+      "margin": 0.1537390832555568,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4251837832600795,
+          "silh_std": 0.029893920814889216,
+          "acc_clean_mean": 0.9291666666666666,
+          "acc_clean_std": 0.04187448175467039,
+          "size_distance_spearman_rho": 0.04157578474208396
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.4348453292365855,
+          "silh_std": 0.03039233188174471,
+          "acc_clean_mean": 0.925,
+          "acc_clean_std": 0.04859126579037751,
+          "size_distance_spearman_rho": 0.04015400752003454
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.035809587309107764,
+          "silh_std": 0.019509069288988937,
+          "acc_clean_mean": 0.9208333333333334,
+          "acc_clean_std": 0.06574889099191457,
+          "size_distance_spearman_rho": 0.7765301775111604
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.2714447000045227,
+          "silh_std": 0.043074008940234894,
+          "acc_clean_mean": 0.7875,
+          "acc_clean_std": 0.1011221758292633,
+          "size_distance_spearman_rho": 0.05853781118631205
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.2339017230544437,
+          "silh_std": 0.024736856709047034,
+          "acc_clean_mean": 0.825,
+          "acc_clean_std": 0.07861650943380503,
+          "size_distance_spearman_rho": 0.15990872971795564
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.017747736589950797,
+          "silh_std": 0.004406504110106793,
+          "acc_clean_mean": 0.8458333333333334,
+          "acc_clean_std": 0.0746519702798705,
+          "size_distance_spearman_rho": 0.451731615305905
+        },
+        "FEATHER": {
+          "silh_mean": 0.11475545134899841,
+          "silh_std": 0.02204782784480688,
+          "acc_clean_mean": 0.6583333333333333,
+          "acc_clean_std": 0.11303883305208781,
+          "size_distance_spearman_rho": 0.14221881346325996
+        },
+        "NetLSD": {
+          "silh_mean": 0.049637819858904954,
+          "silh_std": 0.0356730108243126,
+          "acc_clean_mean": 0.9541666666666668,
+          "acc_clean_std": 0.05086064839889043,
+          "size_distance_spearman_rho": 0.14323271771334906
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.0870997361138224,
+          "silh_std": 0.028202147981021376,
+          "acc_clean_mean": 0.6416666666666666,
+          "acc_clean_std": 0.11211353372561424,
+          "size_distance_spearman_rho": 0.15402716008188055
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": -0.014805498329775362,
+          "silh_std": 0.03142169002203394,
+          "acc_clean_mean": 0.7916666666666667,
+          "acc_clean_std": 0.0968245836551854,
+          "size_distance_spearman_rho": 0.40855118843918004
+        },
+        "TopER Degree": {
+          "silh_mean": -0.07668209471719745,
+          "silh_std": 0.020770081574754018,
+          "acc_clean_mean": 0.7166666666666667,
+          "acc_clean_std": 0.1034139470499238,
+          "size_distance_spearman_rho": 0.27786896872563255
+        }
+      }
+    },
+    {
+      "seed_idx": 5,
+      "seed_np": 1085,
+      "seed_py": 2155,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.3159391595071058,
+      "margin": 0.1536548626170422,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.469594022124148,
+          "silh_std": 0.031174150756014585,
+          "acc_clean_mean": 0.9208333333333334,
+          "acc_clean_std": 0.06833841444523635,
+          "size_distance_spearman_rho": 0.04954787130118647
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.4811891215246019,
+          "silh_std": 0.03197702676668341,
+          "acc_clean_mean": 0.9333333333333333,
+          "acc_clean_std": 0.0565194165260439,
+          "size_distance_spearman_rho": 0.047629406016241216
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.03768686584734762,
+          "silh_std": 0.019364154572592353,
+          "acc_clean_mean": 0.9375,
+          "acc_clean_std": 0.05667279378639768,
+          "size_distance_spearman_rho": 0.7711586928834823
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.3159391595071058,
+          "silh_std": 0.04154304974311486,
+          "acc_clean_mean": 0.7916666666666666,
+          "acc_clean_std": 0.09128709291752769,
+          "size_distance_spearman_rho": 0.06766786310767457
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.27402777457470584,
+          "silh_std": 0.026553673212305687,
+          "acc_clean_mean": 0.8166666666666668,
+          "acc_clean_std": 0.08975274678557507,
+          "size_distance_spearman_rho": 0.16705184332278256
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.02154710373056613,
+          "silh_std": 0.004723807560023759,
+          "acc_clean_mean": 0.8625,
+          "acc_clean_std": 0.08750000000000002,
+          "size_distance_spearman_rho": 0.45236481231495185
+        },
+        "FEATHER": {
+          "silh_mean": 0.12879050237497622,
+          "silh_std": 0.022836513330038503,
+          "acc_clean_mean": 0.7333333333333334,
+          "acc_clean_std": 0.08579691784155835,
+          "size_distance_spearman_rho": 0.14867727585634308
+        },
+        "NetLSD": {
+          "silh_mean": 0.04770282969998453,
+          "silh_std": 0.046600146300771514,
+          "acc_clean_mean": 0.9541666666666668,
+          "acc_clean_std": 0.06023680122833734,
+          "size_distance_spearman_rho": 0.15051292506613836
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.07999834083188959,
+          "silh_std": 0.03096918627756601,
+          "acc_clean_mean": 0.6875,
+          "acc_clean_std": 0.10248644896874036,
+          "size_distance_spearman_rho": 0.14131940903308277
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.0016868065951380854,
+          "silh_std": 0.030420775454815818,
+          "acc_clean_mean": 0.7791666666666667,
+          "acc_clean_std": 0.10043308994328291,
+          "size_distance_spearman_rho": 0.4044733538306053
+        },
+        "TopER Degree": {
+          "silh_mean": -0.09111631567461428,
+          "silh_std": 0.020882099998831553,
+          "acc_clean_mean": 0.7375,
+          "acc_clean_std": 0.107124667768187,
+          "size_distance_spearman_rho": 0.2828385200788087
+        }
+      }
+    },
+    {
+      "seed_idx": 6,
+      "seed_np": 1102,
+      "seed_py": 2186,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.29005812876337744,
+      "margin": 0.16232828769779484,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4523864164611723,
+          "silh_std": 0.032195546785641155,
+          "acc_clean_mean": 0.9208333333333332,
+          "acc_clean_std": 0.039308254716902524,
+          "size_distance_spearman_rho": 0.032034721123927336
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.46192193942130166,
+          "silh_std": 0.03280180110103678,
+          "acc_clean_mean": 0.9083333333333332,
+          "acc_clean_std": 0.04082482904638629,
+          "size_distance_spearman_rho": 0.03032376084792827
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.03211730129430479,
+          "silh_std": 0.019681705026109213,
+          "acc_clean_mean": 0.9375,
+          "acc_clean_std": 0.05965758776365147,
+          "size_distance_spearman_rho": 0.7794793008139713
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.29005812876337744,
+          "silh_std": 0.04304560668154118,
+          "acc_clean_mean": 0.8333333333333334,
+          "acc_clean_std": 0.08740073734751264,
+          "size_distance_spearman_rho": 0.05235430351609064
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.2687695291199851,
+          "silh_std": 0.027716438032223997,
+          "acc_clean_mean": 0.8125,
+          "acc_clean_std": 0.08175590362645245,
+          "size_distance_spearman_rho": 0.1564615047689643
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.019287429375621657,
+          "silh_std": 0.004381587274189845,
+          "acc_clean_mean": 0.8458333333333332,
+          "acc_clean_std": 0.07465197027987047,
+          "size_distance_spearman_rho": 0.45119457100805793
+        },
+        "FEATHER": {
+          "silh_mean": 0.1266792221368788,
+          "silh_std": 0.02360879553219329,
+          "acc_clean_mean": 0.7125,
+          "acc_clean_std": 0.0863013132383666,
+          "size_distance_spearman_rho": 0.14725648096233715
+        },
+        "NetLSD": {
+          "silh_mean": 0.08080957135312,
+          "silh_std": 0.043947561645900864,
+          "acc_clean_mean": 0.9208333333333334,
+          "acc_clean_std": 0.0657488909919146,
+          "size_distance_spearman_rho": 0.1323184654373556
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.0655644269924987,
+          "silh_std": 0.030661437318130615,
+          "acc_clean_mean": 0.6291666666666668,
+          "acc_clean_std": 0.0993905036823047,
+          "size_distance_spearman_rho": 0.15489377302136328
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.00828754333002601,
+          "silh_std": 0.028495826183085146,
+          "acc_clean_mean": 0.775,
+          "acc_clean_std": 0.10897247358851685,
+          "size_distance_spearman_rho": 0.44242346028506235
+        },
+        "TopER Degree": {
+          "silh_mean": -0.07367704395734971,
+          "silh_std": 0.02032948830614702,
+          "acc_clean_mean": 0.7291666666666667,
+          "acc_clean_std": 0.10905210273585333,
+          "size_distance_spearman_rho": 0.31882604523122254
+        }
+      }
+    },
+    {
+      "seed_idx": 7,
+      "seed_np": 1119,
+      "seed_py": 2217,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.29632289856578614,
+      "margin": 0.14718449060269406,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4435073891684802,
+          "silh_std": 0.03505958227994869,
+          "acc_clean_mean": 0.9041666666666666,
+          "acc_clean_std": 0.049476425362658005,
+          "size_distance_spearman_rho": 0.04232394393830258
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.4527904761937064,
+          "silh_std": 0.03572140404794699,
+          "acc_clean_mean": 0.9125,
+          "acc_clean_std": 0.04732423621500228,
+          "size_distance_spearman_rho": 0.0410090144394017
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.03635781528925139,
+          "silh_std": 0.02057339419469292,
+          "acc_clean_mean": 0.9249999999999998,
+          "acc_clean_std": 0.05204164998665333,
+          "size_distance_spearman_rho": 0.7742607668812087
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.29632289856578614,
+          "silh_std": 0.04783909396062542,
+          "acc_clean_mean": 0.8208333333333334,
+          "acc_clean_std": 0.07228896488707279,
+          "size_distance_spearman_rho": 0.07011873694938894
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.2594850290333969,
+          "silh_std": 0.02657747337303776,
+          "acc_clean_mean": 0.8375,
+          "acc_clean_std": 0.04732423621500228,
+          "size_distance_spearman_rho": 0.17684586604668298
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.02018699803157502,
+          "silh_std": 0.004059396500645106,
+          "acc_clean_mean": 0.8833333333333332,
+          "acc_clean_std": 0.09090593428863095,
+          "size_distance_spearman_rho": 0.46034713364153473
+        },
+        "FEATHER": {
+          "silh_mean": 0.11665711896322362,
+          "silh_std": 0.021735594692715486,
+          "acc_clean_mean": 0.725,
+          "acc_clean_std": 0.08374896350934075,
+          "size_distance_spearman_rho": 0.1474364890337255
+        },
+        "NetLSD": {
+          "silh_mean": 0.04205385039166629,
+          "silh_std": 0.04135613489454487,
+          "acc_clean_mean": 0.9125,
+          "acc_clean_std": 0.043501277120460626,
+          "size_distance_spearman_rho": 0.14560359986519456
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.061284703294201354,
+          "silh_std": 0.028824999330901335,
+          "acc_clean_mean": 0.6583333333333333,
+          "acc_clean_std": 0.07637626158259735,
+          "size_distance_spearman_rho": 0.13726027500559532
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.011319353529167974,
+          "silh_std": 0.027780645084512366,
+          "acc_clean_mean": 0.8125,
+          "acc_clean_std": 0.08789592962387077,
+          "size_distance_spearman_rho": 0.4423389645743238
+        },
+        "TopER Degree": {
+          "silh_mean": -0.06443441828758449,
+          "silh_std": 0.018675026901686022,
+          "acc_clean_mean": 0.7125,
+          "acc_clean_std": 0.10777097630314636,
+          "size_distance_spearman_rho": 0.27381130498634454
+        }
+      }
+    },
+    {
+      "seed_idx": 8,
+      "seed_np": 1136,
+      "seed_py": 2248,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.3280916113718032,
+      "margin": 0.12473137454001221,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4528229859118154,
+          "silh_std": 0.034573193685086025,
+          "acc_clean_mean": 0.95,
+          "acc_clean_std": 0.04082482904638631,
+          "size_distance_spearman_rho": 0.03437120069174609
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.46255417265388926,
+          "silh_std": 0.03518761426997084,
+          "acc_clean_mean": 0.9541666666666668,
+          "acc_clean_std": 0.039308254716902524,
+          "size_distance_spearman_rho": 0.03269844449158316
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.033697610340272834,
+          "silh_std": 0.019338960893379702,
+          "acc_clean_mean": 0.8875,
+          "acc_clean_std": 0.08946212730659955,
+          "size_distance_spearman_rho": 0.7739503861435367
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.3280916113718032,
+          "silh_std": 0.043827221189858094,
+          "acc_clean_mean": 0.8041666666666668,
+          "acc_clean_std": 0.1021470889344272,
+          "size_distance_spearman_rho": 0.05091221031360495
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.2888538023285909,
+          "silh_std": 0.026287253745037324,
+          "acc_clean_mean": 0.8208333333333334,
+          "acc_clean_std": 0.07694243880258078,
+          "size_distance_spearman_rho": 0.1545968755741197
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.0240638827601152,
+          "silh_std": 0.005066162986593762,
+          "acc_clean_mean": 0.8583333333333334,
+          "acc_clean_std": 0.04639803635691684,
+          "size_distance_spearman_rho": 0.4574326906469206
+        },
+        "FEATHER": {
+          "silh_mean": 0.133672646192351,
+          "silh_std": 0.022087984759694732,
+          "acc_clean_mean": 0.775,
+          "acc_clean_std": 0.05951190357119042,
+          "size_distance_spearman_rho": 0.1497247227801959
+        },
+        "NetLSD": {
+          "silh_mean": 0.07872737597345691,
+          "silh_std": 0.04755653845358225,
+          "acc_clean_mean": 0.9458333333333332,
+          "acc_clean_std": 0.056056766862807125,
+          "size_distance_spearman_rho": 0.14078378441245867
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.06807539399877315,
+          "silh_std": 0.02905025306872826,
+          "acc_clean_mean": 0.6958333333333334,
+          "acc_clean_std": 0.0813300887330964,
+          "size_distance_spearman_rho": 0.16441513008433056
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": 0.0014472121687407892,
+          "silh_std": 0.02931476858121386,
+          "acc_clean_mean": 0.8041666666666666,
+          "acc_clean_std": 0.08750000000000001,
+          "size_distance_spearman_rho": 0.41994794188763757
+        },
+        "TopER Degree": {
+          "silh_mean": -0.09243070985414761,
+          "silh_std": 0.019163891756988863,
+          "acc_clean_mean": 0.7708333333333334,
+          "acc_clean_std": 0.0898494110535326,
+          "size_distance_spearman_rho": 0.3038353988956586
+        }
+      }
+    },
+    {
+      "seed_idx": 9,
+      "seed_np": 1153,
+      "seed_py": 2279,
+      "best_baseline": "Kernel Shortest Path",
+      "best_baseline_silh": 0.3104222768823751,
+      "margin": 0.14036108759000276,
+      "passed_criterion": true,
+      "scores": {
+        "Diversity Curves (Shortest Path)": {
+          "silh_mean": 0.4507833644723779,
+          "silh_std": 0.03138293857142266,
+          "acc_clean_mean": 0.9250000000000002,
+          "acc_clean_std": 0.06400954789890506,
+          "size_distance_spearman_rho": 0.03831211800758896
+        },
+        "Diversity Curves (SP, PCA-2)": {
+          "silh_mean": 0.45995113192447357,
+          "silh_std": 0.03198599613692391,
+          "acc_clean_mean": 0.9125000000000002,
+          "acc_clean_std": 0.07083333333333333,
+          "size_distance_spearman_rho": 0.036826467399613344
+        },
+        "Spread Function (Shortest Path)": {
+          "silh_mean": 0.03251926860517697,
+          "silh_std": 0.01877615579464711,
+          "acc_clean_mean": 0.8958333333333334,
+          "acc_clean_std": 0.08175590362645242,
+          "size_distance_spearman_rho": 0.7733199823590253
+        },
+        "Kernel Shortest Path": {
+          "silh_mean": 0.3104222768823751,
+          "silh_std": 0.04399490593967689,
+          "acc_clean_mean": 0.7833333333333333,
+          "acc_clean_std": 0.11755613316388237,
+          "size_distance_spearman_rho": 0.0624552839779371
+        },
+        "Kernel Core Framework": {
+          "silh_mean": 0.24234316334059597,
+          "silh_std": 0.025342386888717542,
+          "acc_clean_mean": 0.8083333333333333,
+          "acc_clean_std": 0.08374896350934075,
+          "size_distance_spearman_rho": 0.16909754463146795
+        },
+        "Kernel WL Optimal Assignment": {
+          "silh_mean": 0.01702458340681641,
+          "silh_std": 0.00405719148453092,
+          "acc_clean_mean": 0.8916666666666668,
+          "acc_clean_std": 0.07021791477646966,
+          "size_distance_spearman_rho": 0.4533004591236098
+        },
+        "FEATHER": {
+          "silh_mean": 0.1242969783353342,
+          "silh_std": 0.023947936512999334,
+          "acc_clean_mean": 0.7416666666666666,
+          "acc_clean_std": 0.048591265790377494,
+          "size_distance_spearman_rho": 0.1450606379118644
+        },
+        "NetLSD": {
+          "silh_mean": 0.09486338225529924,
+          "silh_std": 0.03974690357771098,
+          "acc_clean_mean": 0.9458333333333332,
+          "acc_clean_std": 0.049476425362658,
+          "size_distance_spearman_rho": 0.13315857854014107
+        },
+        "SpectralZoo": {
+          "silh_mean": 0.0668230598986388,
+          "silh_std": 0.03266203514158999,
+          "acc_clean_mean": 0.6333333333333333,
+          "acc_clean_std": 0.055277079839256685,
+          "size_distance_spearman_rho": 0.1593334092914781
+        },
+        "PH Vietoris Rips": {
+          "silh_mean": -0.001717607852246457,
+          "silh_std": 0.027676115738093338,
+          "acc_clean_mean": 0.7958333333333334,
+          "acc_clean_std": 0.07083333333333333,
+          "size_distance_spearman_rho": 0.4294604684112027
+        },
+        "TopER Degree": {
+          "silh_mean": -0.07843943549218442,
+          "silh_std": 0.020614256193914812,
+          "acc_clean_mean": 0.7291666666666667,
+          "acc_clean_std": 0.08385254915624213,
+          "size_distance_spearman_rho": 0.2409331870142694
+        }
+      }
+    }
+  ]
+}

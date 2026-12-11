@@ -1,0 +1,98 @@
+{
+ "tool": "export_trace.py 0.8.6",
+ "exported_at": "2026-12-11T17:39:22+05:30",
+ "settings": {
+  "reasoning": false,
+  "subagents": true,
+  "max_chars": 20000,
+  "redact_words": 4
+ },
+ "redacted": {
+  "email": 39,
+  "home-path": 372,
+  "id": 69,
+  "identity": 51,
+  "word": 37
+ },
+ "session_hashes": {
+  "salt": "88ce4bb2003b1fa4",
+  "hashes": [
+   "06650f75cb6aeeb609f0",
+   "0ef80fc91a2feb002a9d",
+   "107e8b63e4949587c157",
+   "108de11d9d6f7df1c1f1",
+   "14d2f8c514d33bc2c34c",
+   "236562e1886617fb08f1",
+   "31b26eb626041e2ee759",
+   "3dcd43f79bfd36f86aca",
+   "3f1c02a7d71e14b4b4be",
+   "44d24edb4998accfb9b7",
+   "4d27eb947acc011eaa5e",
+   "553ab8ccb8f3c7d87d1c",
+   "5e7e3df7fa925515606f",
+   "6079a2bdb773250dc962",
+   "691c519911ec865fe567",
+   "76af209e217776fa76f1",
+   "79d9f3220ad8aea593a5",
+   "87d6bdf001f169f60fb5",
+   "89d655c5535d4bc80000",
+   "8ef75977900dc145917a",
+   "93458ee16d2bc3148f8a",
+   "9a434aa487617b3890d0",
+   "9d8d0bbf2801c0117e62",
+   "ab26bad26d7b6dc51442",
+   "afb0f01c54a29973cead",
+   "b695ca128ff50095c6fe",
+   "b7ff95b4f07b82dd4146",
+   "b9841159b1c49448cd32",
+   "c57dab34c1789531509d",
+   "ca7283ea7794f41aa8c7",
+   "cb97a0bf129fd107c2c8",
+   "d4be4077aaa9801a6e4d",
+   "d738aabac5eb1af43f58",
+   "d923b8ec6d05850a357a",
+   "de9696013f2bb2fefdeb",
+   "df4cf4c7da50bcaf22a6",
+   "dfcf688be7fdc4755538",
+   "e9f1af31ad6a219fc1c6",
+   "f19022c98c1324421770",
+   "f9b36f20b289d7ef41ac",
+   "fe5d768e0b47b513cf7d"
+  ]
+ },
+ "files": [
+  {
+   "file": "session.jsonl",
+   "events_read": 451,
+   "events_written": 333,
+   "first_event": "2026-12-11T11:22:17.434Z",
+   "last_event": "2026-12-11T12:09:18.307Z",
+   "user_messages_after_brief": 0,
+   "other_messages_after_brief": {
+    "notification": 10
+   },
+   "dropped": {
+    "event: agent_spec": 1,
+    "event: extension": 5,
+    "extension message": 2,
+    "event: tool_definitions": 1,
+    "the agent's notes between tool calls (kept only with --with-notes, your user's choice)": 63,
+    "tool output: private folder": 12,
+    "tool output: file outside the project": 12,
+    "tool output: listing command": 1,
+    "event: work_summary": 36,
+    "tool output: a command that names a path outside the project": 22,
+    "arguments of a file tool call whose output is withheld": 7,
+    "event: finish": 10,
+    "characters of long tool output": 1931,
+    "non-text part": 10
+   },
+   "settings": {
+    "reasoning": false,
+    "subagents": true,
+    "max_chars": 20000,
+    "redact_words": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+  "schema": "neurips26-repro-summary/v1",
+  "claim_id": "2605.06466/table-1",
+  "paper": "Diversity Curves for Graph Representation Learning",
+  "arxiv_id": "2605.06466",
+  "claim_source": "Table 1, page 7 (extended in Table S.1, page 30)",
+  "verdict": "verified",
+  "reported": 0.423,
+  "measured": 0.423251,
+  "entrypoint": "bash run.sh",
+  "hardware": "Apple Silicon CPU (local, no GPU)",
+  "scores": [
+    "silhouette"
+  ],
+  "headline": {
+    "paper_divcurves_silh": 0.423,
+    "paper_divcurves_silh_std": 0.034,
+    "reproduced_divcurves_silh": 0.423251,
+    "reproduced_divcurves_silh_std": 0.034222,
+    "paper_best_baseline_silh": 0.284,
+    "reproduced_best_baseline_silh": 0.284192,
+    "reproduced_best_baseline_silh_std": 0.043685,
+    "margin_over_best_baseline": 0.139058,
+    "multiseed_10_divcurves_silh_mean": 0.446976,
+    "multiseed_10_divcurves_silh_std": 0.014069,
+    "multiseed_10_best_baseline_silh_mean": 0.298209,
+    "multiseed_10_seeds_passing_criterion": 10,
+    "multiseed_10_total_seeds": 10,
+    "theorems_all_passed": true
+  },
+  "arms": [
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "Diversity Curves (Shortest Path)",
+      "valid": 1.0,
+      "silhouette": 0.423251,
+      "silhouette_std": 0.034222,
+      "acc_clean": 0.895833,
+      "acc_upstream": 0.904167,
+      "size_confounding_rho": 0.036187
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "Kernel Shortest Path",
+      "valid": 1.0,
+      "silhouette": 0.284192,
+      "silhouette_std": 0.043685,
+      "acc_clean": 0.770833,
+      "acc_upstream": 0.770833,
+      "size_confounding_rho": 0.055863
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "FEATHER",
+      "valid": 1.0,
+      "silhouette": 0.10786,
+      "silhouette_std": 0.023478,
+      "acc_clean": 0.741667,
+      "acc_upstream": 0.75,
+      "size_confounding_rho": 0.153941
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "NetLSD",
+      "valid": 1.0,
+      "silhouette": 0.05525,
+      "silhouette_std": 0.037855,
+      "acc_clean": 0.916667,
+      "acc_upstream": 0.9,
+      "size_confounding_rho": 0.143929
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "SpectralZoo",
+      "valid": 1.0,
+      "silhouette": 0.051098,
+      "silhouette_std": 0.030475,
+      "acc_clean": 0.6625,
+      "acc_upstream": 0.704167,
+      "size_confounding_rho": 0.153811
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "Kernel WL Optimal Assignment",
+      "valid": 1.0,
+      "silhouette": 0.019174,
+      "silhouette_std": 0.004455,
+      "acc_clean": 0.8625,
+      "acc_upstream": 0.9,
+      "size_confounding_rho": 0.456209
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "PH Vietoris Rips",
+      "valid": 1.0,
+      "silhouette": -0.010201,
+      "silhouette_std": 0.030998,
+      "acc_clean": 0.75,
+      "acc_upstream": 0.783333,
+      "size_confounding_rho": 0.430623
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "TopER Degree",
+      "valid": 1.0,
+      "silhouette": -0.064163,
+      "silhouette_std": 0.0214,
+      "acc_clean": 0.675,
+      "acc_upstream": 0.758333,
+      "size_confounding_rho": 0.2838
+    },
+    {
+      "group": "table1_exact_seed_240",
+      "arm": "Spread Function (Shortest Path)",
+      "valid": 1.0,
+      "silhouette": 0.032804,
+      "silhouette_std": 0.019242,
+      "acc_clean": 0.891667,
+      "acc_upstream": 0.829167,
+      "size_confounding_rho": 0.776759
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Diversity Curves (Shortest Path)",
+      "valid": 1.0,
+      "silhouette": 0.446976,
+      "silhouette_std": 0.014069,
+      "acc_clean": 0.923333
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Diversity Curves (SP, PCA-2)",
+      "valid": 1.0,
+      "silhouette": 0.456613,
+      "silhouette_std": 0.01463,
+      "acc_clean": 0.922083
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Spread Function (Shortest Path)",
+      "valid": 1.0,
+      "silhouette": 0.034408,
+      "silhouette_std": 0.002679,
+      "acc_clean": 0.91375
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Kernel Shortest Path",
+      "valid": 1.0,
+      "silhouette": 0.298209,
+      "silhouette_std": 0.020404,
+      "acc_clean": 0.806667
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Kernel Core Framework",
+      "valid": 1.0,
+      "silhouette": 0.259578,
+      "silhouette_std": 0.016526,
+      "acc_clean": 0.819167
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "Kernel WL Optimal Assignment",
+      "valid": 1.0,
+      "silhouette": 0.020156,
+      "silhouette_std": 0.002121,
+      "acc_clean": 0.864583
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "FEATHER",
+      "valid": 1.0,
+      "silhouette": 0.121994,
+      "silhouette_std": 0.008072,
+      "acc_clean": 0.722917
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "NetLSD",
+      "valid": 1.0,
+      "silhouette": 0.071875,
+      "silhouette_std": 0.024596,
+      "acc_clean": 0.93625
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "SpectralZoo",
+      "valid": 1.0,
+      "silhouette": 0.070757,
+      "silhouette_std": 0.008238,
+      "acc_clean": 0.65
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "PH Vietoris Rips",
+      "valid": 1.0,
+      "silhouette": 0.00195,
+      "silhouette_std": 0.00717,
+      "acc_clean": 0.795
+    },
+    {
+      "group": "multiseed_10x240_regenerated",
+      "arm": "TopER Degree",
+      "valid": 1.0,
+      "silhouette": -0.081458,
+      "silhouette_std": 0.008113,
+      "acc_clean": 0.712083
+    }
+  ]
+}

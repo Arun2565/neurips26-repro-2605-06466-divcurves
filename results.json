@@ -1,0 +1,19 @@
+{
+  "claim_id": "2605.06466/table-1",
+  "verdict": "verified",
+  "metric": "silhouette_score",
+  "reported": 0.423,
+  "reported_std": 0.034,
+  "measured": 0.4233,
+  "measured_std": 0.0342,
+  "best_baseline_name": "Kernel Shortest Path",
+  "best_baseline_reported": 0.284,
+  "best_baseline_measured": 0.2842,
+  "multiseed_10_measured_mean": 0.447,
+  "multiseed_10_measured_std": 0.0141,
+  "multiseed_10_pass_count": "10/10",
+  "tolerance": 0.03,
+  "entrypoint": "run.sh",
+  "hardware": "Apple Silicon CPU (local, no GPU)",
+  "runtime_min": 11.73
+}

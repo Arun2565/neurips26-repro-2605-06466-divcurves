@@ -1,0 +1,20 @@
+{"group": "table1_exact_seed_240", "arm": "Diversity Curves (Shortest Path)", "valid": 1.0, "silhouette": 0.423251}
+{"group": "table1_exact_seed_240", "arm": "Kernel Shortest Path", "valid": 1.0, "silhouette": 0.284192}
+{"group": "table1_exact_seed_240", "arm": "FEATHER", "valid": 1.0, "silhouette": 0.10786}
+{"group": "table1_exact_seed_240", "arm": "NetLSD", "valid": 1.0, "silhouette": 0.05525}
+{"group": "table1_exact_seed_240", "arm": "SpectralZoo", "valid": 1.0, "silhouette": 0.051098}
+{"group": "table1_exact_seed_240", "arm": "Kernel WL Optimal Assignment", "valid": 1.0, "silhouette": 0.019174}
+{"group": "table1_exact_seed_240", "arm": "PH Vietoris Rips", "valid": 1.0, "silhouette": -0.010201}
+{"group": "table1_exact_seed_240", "arm": "TopER Degree", "valid": 1.0, "silhouette": -0.064163}
+{"group": "table1_exact_seed_240", "arm": "Spread Function (Shortest Path)", "valid": 1.0, "silhouette": 0.032804}
+{"group": "multiseed_10x240_regenerated", "arm": "Diversity Curves (Shortest Path)", "valid": 1.0, "silhouette": 0.446976}
+{"group": "multiseed_10x240_regenerated", "arm": "Diversity Curves (SP, PCA-2)", "valid": 1.0, "silhouette": 0.456613}
+{"group": "multiseed_10x240_regenerated", "arm": "Spread Function (Shortest Path)", "valid": 1.0, "silhouette": 0.034408}
+{"group": "multiseed_10x240_regenerated", "arm": "Kernel Shortest Path", "valid": 1.0, "silhouette": 0.298209}
+{"group": "multiseed_10x240_regenerated", "arm": "Kernel Core Framework", "valid": 1.0, "silhouette": 0.259578}
+{"group": "multiseed_10x240_regenerated", "arm": "Kernel WL Optimal Assignment", "valid": 1.0, "silhouette": 0.020156}
+{"group": "multiseed_10x240_regenerated", "arm": "FEATHER", "valid": 1.0, "silhouette": 0.121994}
+{"group": "multiseed_10x240_regenerated", "arm": "NetLSD", "valid": 1.0, "silhouette": 0.071875}
+{"group": "multiseed_10x240_regenerated", "arm": "SpectralZoo", "valid": 1.0, "silhouette": 0.070757}
+{"group": "multiseed_10x240_regenerated", "arm": "PH Vietoris Rips", "valid": 1.0, "silhouette": 0.00195}
+{"group": "multiseed_10x240_regenerated", "arm": "TopER Degree", "valid": 1.0, "silhouette": -0.081458}

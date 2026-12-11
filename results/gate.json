@@ -1,0 +1,184 @@
+{
+ "command": "results_gate.py results/gate_records.jsonl --by arm --group group --metric silhouette --better higher --trivial 0.0 --trivial-is-zero Silhouette score of 0.0 is the analytical reference for overlapping clusters (Structural num_nodes control scores -0.083) --expected-collapse PH Vietoris Rips Paper Table 1 reports PH Vietoris Rips at -0.010 \u00b1 0.031 (near-zero overlapping clusters) --valid valid --out results/gate.json",
+ "status": "passed",
+ "try_out": false,
+ "gate_version": 2,
+ "checked_rows": 20,
+ "plan_line": "Results check on the small test: PASSED on 20 run(s)",
+ "metrics": [
+  "silhouette"
+ ],
+ "rows": [
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "Diversity Curves (Shortest Path)",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.423251
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "FEATHER",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.10786
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "Kernel Shortest Path",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.284192
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "Kernel WL Optimal Assignment",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.019174
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "NetLSD",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.05525
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "PH Vietoris Rips",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": -0.010201
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "SpectralZoo",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.051098
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "Spread Function (Shortest Path)",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.032804
+  },
+  {
+   "group": "table1_exact_seed_240",
+   "arm": "TopER Degree",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": -0.064163
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Diversity Curves (SP, PCA-2)",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.456613
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Diversity Curves (Shortest Path)",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.446976
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "FEATHER",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.121994
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Kernel Core Framework",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.259578
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Kernel Shortest Path",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.298209
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Kernel WL Optimal Assignment",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.020156
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "NetLSD",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.071875
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "PH Vietoris Rips",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.00195
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "SpectralZoo",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.070757
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "Spread Function (Shortest Path)",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": 0.034408
+  },
+  {
+   "group": "multiseed_10x240_regenerated",
+   "arm": "TopER Degree",
+   "seed": "-",
+   "valid": 1.0,
+   "silhouette": -0.081458
+  }
+ ],
+ "units_with_more_than_one_record": 0,
+ "unit_records": [],
+ "left_out_by_choice": [],
+ "statements": [
+  "TRIVIAL IS ZERO, by your statement (--trivial-is-zero): Silhouette score of 0.0 is the analytical reference for overlapping clusters (Structural num_nodes control scores -0.083). It covers: silhouette in group=table1_exact_seed_240 (--trivial); silhouette in group=multiseed_10x240_regenerated (--trivial)"
+ ],
+ "problems": [],
+ "missing": [],
+ "notes": [],
+ "trivial_is_zero": "Silhouette score of 0.0 is the analytical reference for overlapping clusters (Structural num_nodes control scores -0.083)",
+ "direction": [
+  "DIRECTION: silhouette in group=table1_exact_seed_240 (higher is better) against --trivial 0: better: Diversity Curves (Shortest Path) 0.4233, FEATHER 0.1079, Kernel Shortest Path 0.2842, Kernel WL Optimal Assignment 0.01917, NetLSD 0.05525, SpectralZoo 0.0511, Spread Function (Shortest Path) 0.0328; not better: PH Vietoris Rips -0.0102, TopER Degree -0.06416. A diagnostic, not a verdict: check the direction and the reference before you read the arms' difference as an effect",
+  "DIRECTION: silhouette in group=multiseed_10x240_regenerated (higher is better) against --trivial 0: better: Diversity Curves (SP, PCA-2) 0.4566, Diversity Curves (Shortest Path) 0.447, FEATHER 0.122, Kernel Core Framework 0.2596, Kernel Shortest Path 0.2982, Kernel WL Optimal Assignment 0.02016, NetLSD 0.07187, SpectralZoo 0.07076, Spread Function (Shortest Path) 0.03441; not better: PH Vietoris Rips 0.00195, TopER Degree -0.08146. A diagnostic, not a verdict: check the direction and the reference before you read the arms' difference as an effect"
+ ],
+ "unequal_rows": null,
+ "varies_by_design": [],
+ "acknowledged": [
+  "collapsed: expected, acknowledged (PH Vietoris Rips: Paper Table 1 reports PH Vietoris Rips at -0.010 \u00b1 0.031 (near-zero overlapping clusters)): group=multiseed_10x240_regenerated silhouette equals the trivial value 0 in every run (0.00195)"
+ ],
+ "replay": [],
+ "not_checked": [
+  "--untrained",
+  "--pred",
+  "--moved/--loss",
+  "--zero-share",
+  "--kl",
+  "--update-fraction",
+  "--replay",
+  "--item (which rows each run scores: only their number was compared)"
+ ],
+ "gate": "GATE PASSED: no problem found in 20 row(s). silhouette in group=table1_exact_seed_240: Diversity Curves (Shortest Path) 0.4233, FEATHER 0.1079, Kernel Shortest Path 0.2842, Kernel WL Optimal Assignment 0.01917, NetLSD 0.05525, PH Vietoris Rips -0.0102, SpectralZoo 0.0511, Spread Function (Shortest Path) 0.0328, TopER Degree -0.06416 against --trivial 0; silhouette in group=multiseed_10x240_regenerated: Diversity Curves (SP, PCA-2) 0.4566, Diversity Curves (Shortest Path) 0.447, FEATHER 0.122, Kernel Core Framework 0.2596, Kernel Shortest Path 0.2982, Kernel WL Optimal Assignment 0.02016, NetLSD 0.07187, PH Vietoris Rips 0.00195, SpectralZoo 0.07076, Spread Function (Shortest Path) 0.03441, TopER Degree -0.08146 against --trivial 0. NOT BETTER THAN THE TRIVIAL REFERENCE (the DIRECTION lines): silhouette in group=table1_exact_seed_240: PH Vietoris Rips -0.0102, TopER Degree -0.06416; silhouette in group=multiseed_10x240_regenerated: PH Vietoris Rips 0.00195, TopER Degree -0.08146. The gate checks that the results are not empty, not which way they point. A score that is not named here was not checked. Put this table in the README."
+}

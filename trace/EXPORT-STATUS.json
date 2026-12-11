@@ -1,0 +1,7 @@
+{
+ "status": "ok",
+ "time": "2026-12-11T17:39:22+05:30",
+ "why": "",
+ "tool": "export_trace.py 0.8.6",
+ "manifest_sha256": "a25910a276b43a0d77c3277a5aa0eeebc05900090b93d9e22082c16c91879eef"
+}

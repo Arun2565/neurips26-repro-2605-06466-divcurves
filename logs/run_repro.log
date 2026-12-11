@@ -1,0 +1,167 @@
+=== [1/4] Generating exact 240-graph benchmark (seed_np=43, seed_py=314) ===
+Generated 240 graphs (nodes 10..29).
+  Running Diversity Curves (Shortest Path) (Diversity Curves)...
+    Silh=0.423 ± 0.034 (paper: 0.423 ± 0.034) | Acc(clean)=0.896 Acc(up)=0.904 | Sizeρ=+0.036 | 8.19s
+  Running Diversity Curves (SP, PCA-2) (Diversity Curves)...
+    Silh=0.432 ± 0.035 (paper: 0.432 ± 0.035) | Acc(clean)=0.879 Acc(up)=0.892 | Sizeρ=+0.035 | 11.11s
+  Running Spread Function (Shortest Path) (Diversity Function)...
+    Silh=0.033 ± 0.019 (paper: 0.033 ± 0.019) | Acc(clean)=0.892 Acc(up)=0.829 | Sizeρ=+0.777 | 0.26s
+  Running NetLSD (Embeddings)...
+    Silh=0.055 ± 0.038 (paper: 0.055 ± 0.038) | Acc(clean)=0.917 Acc(up)=0.900 | Sizeρ=+0.144 | 0.54s
+  Running FEATHER (Embeddings)...
+    Silh=0.108 ± 0.023 (paper: 0.108 ± 0.023) | Acc(clean)=0.742 Acc(up)=0.750 | Sizeρ=+0.154 | 0.33s
+  Running SpectralZoo (Embeddings)...
+    Silh=0.051 ± 0.030 (paper: 0.050 ± 0.031) | Acc(clean)=0.662 Acc(up)=0.704 | Sizeρ=+0.154 | 7.24s
+  Running Graph2Vec (Embeddings)...
+    Silh=-0.005 ± 0.001 (paper: -0.005 ± 0.001) | Acc(clean)=0.342 Acc(up)=0.512 | Sizeρ=-0.010 | 0.19s
+  Running Kernel Shortest Path (Kernel)...
+    Silh=0.284 ± 0.044 (paper: 0.284 ± 0.044) | Acc(clean)=0.771 Acc(up)=0.771 | Sizeρ=+0.056 | 0.62s
+  Running Kernel Shortest Path MDS (Kernel)...
+    Silh=0.274 ± 0.038 (paper: 0.274 ± 0.038) | Acc(clean)=0.767 Acc(up)=0.767 | Sizeρ=+0.057 | 0.57s
+  Running Kernel WL Optimal Assignment (Kernel)...
+    Silh=0.019 ± 0.004 (paper: 0.019 ± 0.004) | Acc(clean)=0.863 Acc(up)=0.900 | Sizeρ=+0.456 | 1.74s
+  Running Kernel WL Optimal Assignment MDS (Kernel)...
+    Silh=0.045 ± 0.020 (paper: 0.045 ± 0.020) | Acc(clean)=0.758 Acc(up)=0.796 | Sizeρ=+0.298 | 1.41s
+  Running Kernel Core Framework (Kernel)...
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+    Silh=0.249 ± 0.026 (paper: 0.249 ± 0.026) | Acc(clean)=0.817 Acc(up)=0.842 | Sizeρ=+0.155 | 4.24s
+  Running Kernel Core Framework MDS (Kernel)...
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+    Silh=0.266 ± 0.026 (paper: 0.266 ± 0.026) | Acc(clean)=0.796 Acc(up)=0.821 | Sizeρ=+0.141 | 3.75s
+  Running Kernel WL (Kernel)...
+    Silh=0.213 ± 0.029 (paper: 0.213 ± 0.029) | Acc(clean)=0.758 Acc(up)=0.746 | Sizeρ=+0.122 | 3.35s
+  Running Kernel WL MDS (Kernel)...
+    Silh=0.239 ± 0.034 (paper: 0.239 ± 0.034) | Acc(clean)=0.808 Acc(up)=0.779 | Sizeρ=+0.119 | 3.48s
+  Running Kernel Pyramid Match (Kernel)...
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+    Silh=0.001 ± 0.009 (paper: 0.002 ± 0.009) | Acc(clean)=0.662 Acc(up)=0.667 | Sizeρ=+0.847 | 1.17s
+  Running Kernel Pyramid Match MDS (Kernel)...
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+    Silh=-0.007 ± 0.011 (paper: -0.009 ± 0.012) | Acc(clean)=0.583 Acc(up)=0.604 | Sizeρ=+0.835 | 0.98s
+  Running Kernel Neighbourhood Hash (Kernel)...
+    Silh=-0.032 ± 0.006 (paper: -0.032 ± 0.006) | Acc(clean)=0.308 Acc(up)=0.500 | Sizeρ=+0.663 | 0.88s
+  Running Kernel Neighbourhood Hash MDS (Kernel)...
+    Silh=-0.067 ± 0.007 (paper: -0.066 ± 0.008) | Acc(clean)=0.317 Acc(up)=0.446 | Sizeρ=+0.728 | 0.83s
+  Running TopER Degree (TopER)...
+done_thresh_degree
+[Runtime] Degree: 0.266 sec
+    Silh=-0.064 ± 0.021 (paper: -0.064 ± 0.021) | Acc(clean)=0.675 Acc(up)=0.758 | Sizeρ=+0.284 | 2.60s
+  Running TopER Popularity (TopER)...
+done_thresh_popularity
+[Runtime] Popularity: 1.570 sec
+    Silh=-0.022 ± 0.037 (paper: -0.022 ± 0.037) | Acc(clean)=0.575 Acc(up)=0.692 | Sizeρ=+0.060 | 1.65s
+  Running TopER Forricci (TopER)...
+done_thresh_fricci
+[Runtime] Forman–Ricci: 0.695 sec
+    Silh=-0.067 ± 0.022 (paper: -0.067 ± 0.022) | Acc(clean)=0.592 Acc(up)=0.646 | Sizeρ=+0.297 | 0.78s
+  Running TopER Olricci (TopER)...
+done_thresh_oricci
+[Runtime] Ollivier–Ricci: 19.164 sec
+    Silh=-0.099 ± 0.016 (paper: -0.099 ± 0.015) | Acc(clean)=0.500 Acc(up)=0.596 | Sizeρ=+0.453 | 19.26s
+  Running TopER Closeness (TopER)...
+done_thresh_closeness
+[Runtime] Closeness: 0.501 sec
+    Silh=-0.093 ± 0.019 (paper: -0.093 ± 0.019) | Acc(clean)=0.529 Acc(up)=0.746 | Sizeρ=+0.316 | 0.55s
+  Running TopER All Filtrations (TopER)...
+done_thresh_degree
+[Runtime] Degree: 0.382 sec
+done_thresh_popularity
+[Runtime] Popularity: 1.548 sec
+done_thresh_fricci
+[Runtime] Forman–Ricci: 0.539 sec
+done_thresh_oricci
+[Runtime] Ollivier–Ricci: 18.111 sec
+done_thresh_closeness
+[Runtime] Closeness: 0.482 sec
+    Silh=-0.056 ± 0.020 (paper: -0.055 ± 0.020) | Acc(clean)=0.671 Acc(up)=0.721 | Sizeρ=+0.310 | 21.48s
+  Running PH Vietoris Rips (Persistent Homology)...
+    Silh=-0.010 ± 0.031 (paper: -0.010 ± 0.031) | Acc(clean)=0.750 Acc(up)=0.783 | Sizeρ=+0.431 | 0.50s
+  Running PH Laplacian (Persistent Homology)...
+    Silh=-0.132 ± 0.018 (paper: -0.132 ± 0.018) | Acc(clean)=0.712 Acc(up)=0.783 | Sizeρ=+0.107 | 0.45s
+  Running PH Alpha Complex (Persistent Homology)...
+    Silh=0.022 ± 0.030 (paper: 0.014 ± 0.021) | Acc(clean)=0.529 Acc(up)=0.642 | Sizeρ=+0.090 | 0.98s
+  Running PH Fricci (Persistent Homology)...
+    Silh=-0.099 ± 0.020 (paper: -0.099 ± 0.020) | Acc(clean)=0.704 Acc(up)=0.742 | Sizeρ=+0.126 | 0.33s
+  Running PH Degree (Persistent Homology)...
+    Silh=-0.160 ± 0.019 (paper: -0.160 ± 0.019) | Acc(clean)=0.608 Acc(up)=0.725 | Sizeρ=+0.107 | 0.30s
+  Running PH Olricci (Persistent Homology)...
+    Silh=-0.125 ± 0.023 (paper: -0.125 ± 0.023) | Acc(clean)=0.596 Acc(up)=0.692 | Sizeρ=+0.125 | 3.21s
+  Running Structural (summary) (Structural Summary)...
+    Silh=-0.078 ± 0.020 | Acc(clean)=0.658 Acc(up)=0.767 | Sizeρ=+0.323 | 0.60s
+  Running Structural (num_nodes) (Structural Summary)...
+    Silh=-0.083 ± 0.013 | Acc(clean)=0.250 Acc(up)=0.250 | Sizeρ=+1.000 | 0.57s
+
+=== [2/4] Running 10-seed regenerated falsification stress test ===
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.450 sec
+  Seed 0: DivCurves=0.449 ± 0.030 vs BestBase(Kernel Shortest Path)=0.297 | margin=+0.152 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.481 sec
+  Seed 1: DivCurves=0.422 ± 0.031 vs BestBase(Kernel Shortest Path)=0.304 | margin=+0.118 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.366 sec
+  Seed 2: DivCurves=0.441 ± 0.032 vs BestBase(Kernel Core Framework)=0.271 | margin=+0.170 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.403 sec
+  Seed 3: DivCurves=0.463 ± 0.028 vs BestBase(Kernel Shortest Path)=0.312 | margin=+0.150 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.393 sec
+  Seed 4: DivCurves=0.425 ± 0.030 vs BestBase(Kernel Shortest Path)=0.271 | margin=+0.154 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.439 sec
+  Seed 5: DivCurves=0.470 ± 0.031 vs BestBase(Kernel Shortest Path)=0.316 | margin=+0.154 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.358 sec
+  Seed 6: DivCurves=0.452 ± 0.032 vs BestBase(Kernel Shortest Path)=0.290 | margin=+0.162 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.377 sec
+  Seed 7: DivCurves=0.444 ± 0.035 vs BestBase(Kernel Shortest Path)=0.296 | margin=+0.147 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.414 sec
+  Seed 8: DivCurves=0.453 ± 0.035 vs BestBase(Kernel Shortest Path)=0.328 | margin=+0.125 | PASS=True
+<PROJECT_ROOT>/.venv/lib/python3.10/site-packages/grakel/graph.py:309: UserWarning: changing format from "adjacency" to "all"
+  warnings.warn('changing format from "adjacency" to "all"')
+done_thresh_degree
+[Runtime] Degree: 0.383 sec
+  Seed 9: DivCurves=0.451 ± 0.031 vs BestBase(Kernel Shortest Path)=0.310 | margin=+0.140 | PASS=True
+
+=== [3/4] Running ablations (repeats R, scale density) & Theorems 1–3 ===
+  Repeats R=1: Silh=0.413 ± 0.034, 4.53s
+  Repeats R=3: Silh=0.423 ± 0.034, 11.53s
+  Repeats R=5: Silh=0.423 ± 0.034, 19.19s
+  Repeats R=10: Silh=0.425 ± 0.034, 36.74s
+  Scales |I|=4: Silh=0.448 ± 0.034, 3.48s
+  Scales |I|=6: Silh=0.435 ± 0.034, 4.16s
+  Scales |I|=10: Silh=0.432 ± 0.034, 5.51s
+  Scales |I|=15: Silh=0.426 ± 0.034, 7.03s
+  Scales |I|=29: Silh=0.423 ± 0.034, 11.21s
+
+=== [4/4] Building explainer payload, figures, summary.json, and HF Parquet dataset ===
+<PROJECT_ROOT>/run_repro.py:302: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Wrote <PROJECT_ROOT>/results/summary.json and <PROJECT_ROOT>/results.json
+Exported 4 Parquet dataset configs to <PROJECT_ROOT>/dataset_export/data
+
+ALL DONE in 812.7s.
